@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>金辉 · 个人作品集</title>
+<link rel="canonical" href="https://personal-jh.cn/">
+<style>
+html{font:100%/1.6 system-ui,sans-serif;background:#dae4f2;color:#192d47}
+body{margin:0;min-height:100svh;display:grid;place-items:center}
+main{max-width:33rem;padding:1.5rem}
+h1{font-size:clamp(2rem,6vw,3.75rem);line-height:1.2;letter-spacing:-.04em}
+a{color:inherit;text-underline-offset:.28em}
+a:focus-visible{outline:3px solid;outline-offset:.35em}
+</style>
+</head>
+<body>
+<main><h1>金辉 · 个人作品集</h1>
+<p><a id="home" href="https://personal-jh.cn/">进入中文作品集 →</a></p></main>
+<script>
+const link = document.getElementById('home');
+const target = new URL(link.href);
+if (/^#[a-z][a-z0-9-]{0,80}$/.test(location.hash)) target.hash = location.hash;
+link.href = target.href;
+if (location.hostname === 'jhxrzs.github.io') location.replace(target.href);
+</script>
+</body>
+</html>
